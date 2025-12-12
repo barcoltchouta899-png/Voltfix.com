@@ -1,0 +1,202 @@
+<!-- Speichere diese Datei als index.html und öffne sie im Browser -->
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>%%BUSINESS_NAME%% — Elektrotechnik & Service</title>
+<meta name="description" content="%%BUSINESS_NAME%% — Moderne Elektrotechnik, Prüfservice & Planung. Zuverlässig, digital und transparent." />
+<style>
+  :root{
+    --bg:#f6f8fb; --card:#ffffff; --accent:#0b6ef0; --muted:#6b7280; --radius:12px;
+    --maxw:1100px; --pad:20px;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#f6f8fb 0%, #eef3ff 100%);color:#111;line-height:1.5}
+  .wrap{max-width:var(--maxw);margin:28px auto;padding:0 16px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#0b6ef0,#00b4ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+  h1{margin:4px 0 0;font-size:20px}
+  .tag{color:var(--muted);font-size:14px}
+  nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-weight:600}
+  .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:26px;align-items:center}
+  .card{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:0 6px 18px rgba(11,110,240,0.06)}
+  .lead{font-size:18px;margin:0 0 12px}
+  .cta{display:inline-block;background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+  .service{background:linear-gradient(180deg,#fff,#fbfdff);padding:12px;border-radius:10px;border:1px solid #f0f4ff}
+  .service h4{margin:6px 0;font-size:15px}
+  .aside .phone{font-weight:800;color:#0a3fa0;font-size:18px}
+  .meta{color:var(--muted);font-size:13px;margin-top:6px}
+  .about{display:flex;gap:18px;align-items:center;margin-top:22px}
+  .about p{margin:0;color:var(--muted)}
+  footer{margin:34px 0 80px;text-align:center;color:var(--muted);font-size:14px}
+  .cols{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+  .review{background:#fff;padding:12px;border-radius:10px;border:1px solid #f3f6ff}
+  form{display:grid;gap:10px}
+  input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6ecff}
+  .small{font-size:13px;color:var(--muted)}
+  /* responsive */
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr; }
+    .services{grid-template-columns:repeat(2,1fr)}
+    .cols{grid-template-columns:1fr}
+  }
+  @media(max-width:520px){
+    .services{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">%%LOGO_INITIALS%%</div>
+      <div>
+        <h1>%%BUSINESS_NAME%%</h1>
+        <div class="tag">Elektrotechnik • Prüfservice • Planung</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#services">Leistungen</a>
+      <a href="#about">Über uns</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="card">
+        <p class="lead"><strong>Moderne Elektrotechnik — klar erklärt, sauber umgesetzt.</strong></p>
+        <p class="small">%%BUSINESS_NAME%% bietet planerische Kompetenz, Prüfservices (z. B. DGUV V3) und saubere Installationen für Privatpersonen und Gewerbe. Schnell, digital und transparent.</p>
+
+        <div class="services" id="services">
+          <div class="service">
+            <h4>Planung & CAD</h4>
+            <div class="small">Klare Pläne, Nachweise & digitale Ordnerstruktur</div>
+          </div>
+          <div class="service">
+            <h4>Prüfservice (DGUV/ E-Check)</h4>
+            <div class="small">Dokumentation & Prüfberichte — rechtssicher</div>
+          </div>
+          <div class="service">
+            <h4>Installation & Reparatur</h4>
+            <div class="small">Schnelle Fehlersuche, sichere Umsetzung</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px">
+          <a class="cta" href="#kontakt" onclick="scrollToContact()">Kostenloses Demo-Angebot</a>
+          <span style="margin-left:12px;color:var(--muted);font-size:14px">oder <strong class="small">Anruf: </strong><a href="tel:%%PHONE%%">%%PHONE%%</a></span>
+        </div>
+      </div>
+
+      <div class="about card" id="about" style="margin-top:14px">
+        <div style="width:86px;height:86px;border-radius:10px;background:linear-gradient(135deg,#001f5b,#0b6ef0);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700">JUNG</div>
+        <div>
+          <h3 style="margin:0 0 6px">Jung. Digital. Verlässlich.</h3>
+          <p class="small">Wir kombinieren frisches Fachwissen aus der Elektrotechnikschule mit digitalen Prozessen — ideal für Betriebe, die modern und organisiert auftreten wollen.</p>
+        </div>
+      </div>
+
+      <div class="cols" style="margin-top:14px">
+        <div class="card">
+          <h4 style="margin:0 0 8px">Kurze Kundenstimmen</h4>
+          <div class="review"><strong>„Sehr sauber dokumentiert — top.“</strong><div class="small">– Kunde, Industrie</div></div>
+        </div>
+        <div class="card">
+          <h4 style="margin:0 0 8px">Warum wir?</h4>
+          <ul class="small" style="margin:0;padding-left:18px">
+            <li>Digitale Übergabe aller Pläne</li>
+            <li>Klare Preise & transparente Berichte</li>
+            <li>Schnelle Reaktionszeit</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="aside">
+      <div class="card">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div>
+            <div class="phone">%%PHONE%%</div>
+            <div class="meta">E-Mail: <a href="mailto:%%EMAIL%%">%%EMAIL%%</a></div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-weight:700;color:var(--muted)">%%LOCATION%%</div>
+            <div class="small">Verfügbar Mo–Fr</div>
+          </div>
+        </div>
+
+        <hr style="border:none;border-top:1px solid #eef4ff;margin:12px 0" />
+
+        <div>
+          <strong class="small">Kurzangebot (Demo)</strong>
+          <p class="small">Kostenlose Vorschau-Website & 30-minuten Check — keine Verpflichtung. Perfekt als erster Schritt.</p>
+          <a class="cta" href="#kontakt" style="display:block;text-align:center">Demo anfragen</a>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="kontakt" class="card" style="margin-top:20px">
+    <h3 style="margin:0 0 8px">Kontakt & Anfrage</h3>
+    <p class="small">Fülle das Formular aus — wir melden uns innerhalb von 24 Stunden.</p>
+
+    <form onsubmit="handleContact(event)">
+      <input type="text" id="name" placeholder="Ihr Name *" required />
+      <input type="tel" id="phone" placeholder="Telefon" />
+      <input type="email" id="email" placeholder="E-Mail *" required />
+      <select id="service">
+        <option value="demo">Kostenlose Demo-Website</option>
+        <option value="planung">Planung & CAD</option>
+        <option value="pruefung">Prüfservice</option>
+        <option value="installation">Installation / Reparatur</option>
+      </select>
+      <textarea id="message" rows="4" placeholder="Kurzbeschreibung (optional)"></textarea>
+      <button class="cta" type="submit">Anfrage per E-Mail senden</button>
+      <div class="small" style="margin-top:8px">Oder ruf an: <a href="tel:%%PHONE%%">%%PHONE%%</a></div>
+    </form>
+  </section>
+
+  <footer>
+    © <span id="year"></span> %%BUSINESS_NAME%% — Alle Rechte vorbehalten.  
+    <div class="small" style="margin-top:6px">Erstellt als Demo • Einfach anpassbar</div>
+  </footer>
+</div>
+
+<script>
+  // Ersetze Platzhalter clientseitig, falls du das nicht manuell tust
+  const REPLACEMENTS = {
+    "%%BUSINESS_NAME%%": "VoltFix",
+    "%%LOGO_INITIALS%%": "VF",
+    "%%PHONE%%": "+49 170 0000000",
+    "%%EMAIL%%": "mail@voltfix.de",
+    "%%LOCATION%%": "Deine Stadt"
+  };
+  document.body.innerHTML = document.body.innerHTML.replace(/%%[A-Z0-9_]+%%/g, m => REPLACEMENTS[m] || m);
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function handleContact(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    const msg = document.getElementById('message').value.trim();
+    const body = encodeURIComponent(
+      `Anfrage von: ${name}\nE-Mail: ${email}\nTelefon: ${phone}\nLeistung: ${service}\n\nNachricht:\n${msg}`
+    );
+    const subject = encodeURIComponent(`Anfrage über Webseite: ${service}`);
+    window.location.href = `mailto:${REPLACEMENTS["%%EMAIL%%"]}?subject=${subject}&body=${body}`;
+  }
+
+  function scrollToContact(){
+    document.querySelector('#kontakt').scrollIntoView({behavior:'smooth'});
+  }
+</script>
+</body>
+</html>
